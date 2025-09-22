@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartDoc Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SmartDoc Explorer</h1>
+        <p>Upload a text document and ask questions about its content.</p>
+
+        <div class="upload-section">
+            <input type="file" id="documentUpload" accept=".txt, .pdf, .docx">
+            <button id="uploadButton">Upload Document</button>
+            <p id="uploadStatus"></p>
+        </div>
+
+        <div class="document-list-section">
+            <h2>Your Uploaded Documents:</h2>
+            <select id="documentSelect">
+                <option value="">-- Select a Document --</option>
+            </select>
+            <p id="selectedDocStatus"></p>
+        </div>
+        <div class="question-section">
+            <textarea id="documentContent" rows="10" placeholder="Uploaded document content will appear here..." readonly></textarea>
+            <input type="text" id="userQuestion" placeholder="Ask a question about the document...">
+            <button id="askButton">Ask AI</button>
+        </div>
+
+        <div class="answer-section">
+            <h2>AI Answer:</h2>
+            <p id="aiAnswer">Your answer will appear here...</p>
+            <p id="loadingMessage" style="display: none;">Thinking...</p>
+            <p id="errorMessage" style="color: red; display: none;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
